@@ -1,6 +1,0 @@
-[build]
-  command = "node generar-contenido.js"
-  publish = "public"
-
-[build.environment]
-  NODE_VERSION = "20"
